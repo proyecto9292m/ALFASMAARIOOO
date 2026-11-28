@@ -4,9 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Política de Privacidad | VíaSegura Colombia</title>
-<meta name="description" content="Política de privacidad de VíaSegura Colombia. Guía educativa sobre seguridad vial y movilidad.">
+<meta name="description" content="Política de privacidad de VíaSegura Colombia. Guía educativa sobre seguridad vial y movilidad en Colombia.">
+<meta name="author" content="JORGE LUIS SANTAMARIA MORENO — VíaSegura Colombia">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#145a32">
+<meta name="theme-color" content="#0b3320">
+<link rel="canonical" href="https://green-tree-097044810.3.azurestaticapps.net/privacidad.html">
 <link rel="icon" href="img/favicon.ico" type="image/x-icon">
 <style>
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -20,24 +22,30 @@
   --radio:16px; --radio-sm:10px; --max:1140px; --trans:0.3s ease;
   --fuente:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
 }
+html, body{ scroll-behavior:smooth; }
 body{ font-family:var(--fuente); color:var(--texto); background:var(--blanco);
   line-height:1.75; font-size:16px; -webkit-font-smoothing:antialiased; }
 .contenedor{ width:100%; max-width:var(--max); margin:0 auto; padding:0 24px; }
+
+/* ===== CABECERA ===== */
 .cabecera{ position:sticky; top:0; background:rgba(255,255,255,0.97);
   backdrop-filter:blur(12px); border-bottom:1px solid var(--borde); z-index:1000; }
 .barra-nav{ display:flex; align-items:center; justify-content:space-between;
-  padding:13px 24px; max-width:var(--max); margin:0 auto; }
+  padding:13px 24px; max-width:var(--max); margin:0 auto; flex-wrap:wrap; gap:12px; }
 .logo{ display:flex; align-items:center; gap:10px; font-weight:800;
   font-size:1.15rem; color:var(--verde-900); text-decoration:none; }
 .logo-icono{ width:40px; height:40px; background:var(--verde-600);
   color:#fff; border-radius:11px; display:grid; place-items:center; font-size:1.1rem; }
-.menu{ display:flex; gap:2px; list-style:none; align-items:center; }
+.menu{ display:flex; gap:4px; list-style:none; align-items:center; flex-wrap:wrap; }
 .menu a{ color:var(--texto); padding:8px 14px; border-radius:var(--radio-sm);
   font-size:0.88rem; font-weight:600; transition:all var(--trans); text-decoration:none; }
 .menu a:hover{ background:var(--verde-50); color:var(--verde-700); }
 .menu a.activo{ color:var(--verde-700); }
-.franja-valores{ background:var(--verde-600); color:#fff; padding:9px 0;
+
+.franja-valores{ background:var(--verde-600); color:#fff; padding:9px 16px;
   text-align:center; font-weight:700; font-size:0.82rem; }
+
+/* ===== CONTENIDO ===== */
 .seccion{ padding:76px 0; }
 .seccion-encabezado{ max-width:740px; margin-bottom:40px; }
 .etiqueta-seccion{ display:inline-block; background:var(--verde-100); color:var(--verde-800);
@@ -49,28 +57,30 @@ h3{ font-size:1.1rem; font-weight:700; color:var(--verde-800); margin:20px 0 8px
 p{ margin:0 0 1rem; color:var(--texto); }
 ul{ margin:0 0 1rem 20px; padding:0; }
 li{ margin-bottom:8px; color:var(--texto); }
+a{ color:var(--verde-700); }
+
 .aviso{ border-radius:var(--radio); padding:22px 28px; border-left:5px solid var(--verde-500);
   background:var(--verde-50); margin:22px 0; }
 .aviso.info{ border-left-color:var(--verde-700); background:var(--verde-100); }
-.pie{ background:var(--verde-900); color:rgba(255,255,255,0.85); padding:56px 0 26px; }
+
+/* ===== PIE DE PÁGINA ===== */
+.pie{ background:var(--verde-900); color:rgba(255,255,255,0.88); padding:56px 0 26px; }
 .pie a{ color:var(--verde-200); transition:opacity var(--trans); text-decoration:none; }
 .pie a:hover{ color:#fff; }
-.pie-rejilla{ display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+.pie-rejilla{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
   gap:30px; margin-bottom:30px; }
 .pie h4{ color:#fff; margin-bottom:12px; }
-.pie p{ color:rgba(255,255,255,0.65); }
+.pie p{ color:rgba(255,255,255,0.72); font-size:0.92rem; }
 .pie ul{ list-style:none; padding:0; margin:0; }
-.pie ul li{ margin-bottom:5px; }
+.pie ul li{ margin-bottom:6px; font-size:0.9rem; }
 .pie-legal{ border-top:1px solid rgba(255,255,255,0.12); padding-top:22px;
-  font-size:0.83rem; text-align:center; color:rgba(255,255,255,0.45); }
-.pie-legal a{ color:rgba(255,255,255,0.7); margin:0 7px; }
+  font-size:0.83rem; text-align:center; color:rgba(255,255,255,0.65); }
+.pie-legal a{ color:rgba(255,255,255,0.85); margin:0 7px; }
 .pie-legal a:hover{ color:#fff; }
-@media (max-width:860px){
-  .menu{ position:absolute; top:66px; left:0; right:0; flex-direction:column;
-    align-items:stretch; background:#fff; border-bottom:1px solid var(--borde);
-    padding:10px 18px; box-shadow:0 12px 40px rgba(11,51,32,0.14); }
-  .menu a{ padding:11px 14px; }
+
+@media (max-width:700px){
   .seccion{ padding:52px 0; }
+  .menu a{ padding:6px 10px; font-size:0.82rem; }
 }
 </style>
 </head>
@@ -93,7 +103,7 @@ li{ margin-bottom:8px; color:var(--texto); }
     </nav>
   </header>
 
-  <div class="franja-valores">🛣️ Guía educativa gratuita · Seguridad vial · Sin pagos · Sin donaciones</div>
+  <div class="franja-valores">🛣️ Guía educativa gratuita · Seguridad vial en Colombia · Sin pagos · Sin donaciones</div>
 
   <main>
     <section class="seccion">
@@ -101,40 +111,44 @@ li{ margin-bottom:8px; color:var(--texto); }
         <div class="seccion-encabezado">
           <span class="etiqueta-seccion">Información legal</span>
           <h1>Política de Privacidad</h1>
-          <p>Última actualización: 2026</p>
+          <p>Última actualización: noviembre de 2026</p>
         </div>
 
         <div class="aviso info">
-          <p><strong>VíaSegura Colombia</strong> es una guía educativa gratuita sobre seguridad vial y movilidad. Esta política explica de forma clara cómo tratamos la información en este sitio.</p>
+          <p><strong>VíaSegura Colombia</strong> es una guía educativa gratuita sobre seguridad vial y movilidad en Colombia, administrada y financiada de forma independiente por <strong>JORGE LUIS SANTAMARIA MORENO</strong>. Esta política explica de forma clara cómo tratamos la información en este sitio.</p>
         </div>
 
-        <h2>1. Información que recopilamos</h2>
-        <p>Este sitio web <strong>no recopila datos personales de forma automática</strong>. No utilizamos cookies, ni scripts de seguimiento, ni herramientas de analítica.</p>
-        <p>Si decides escribirnos por correo electrónico, recibiremos únicamente la información que tú decidas incluir en tu mensaje (como tu nombre y dirección de correo).</p>
+        <h2>1. Responsable del tratamiento</h2>
+        <p>El responsable del sitio web <code>https://green-tree-097044810.3.azurestaticapps.net/</code> y del tratamiento de los datos enviados voluntariamente es <strong>JORGE LUIS SANTAMARIA MORENO</strong>, en Colombia. Para consultas relacionadas con privacidad, puedes escribir a <a href="mailto:marinoharold68@gmail.com" style="color:var(--verde-700); font-weight:600;">marinoharold68@gmail.com</a>.</p>
 
-        <h2>2. Uso de la información</h2>
+        <h2>2. Información que recopilamos</h2>
+        <p>Este sitio web <strong>no recopila datos personales de forma automática</strong>. No utilizamos cookies, scripts de seguimiento ni formularios de registro obligatorio.</p>
+        <p>Si decides escribirnos por correo electrónico, recibiremos únicamente la información que tú decidas incluir en tu mensaje (como tu nombre, dirección de correo y consulta).</p>
+
+        <h2>3. Uso de la información</h2>
         <p>La información que nos envíes por correo electrónico se utilizará únicamente para:</p>
         <ul>
-          <li>Responder a tus preguntas o comentarios.</li>
-          <li>Mejorar el contenido educativo de la guía.</li>
+          <li>Responder a tus preguntas, comentarios o sugerencias sobre la guía.</li>
+          <li>Mejorar la claridad y calidad del contenido educativo publicado.</li>
         </ul>
-        <p>No compartimos, vendemos ni transferimos tu información a terceros.</p>
+        <p>No vendemos, alquilamos, compartimos ni transferimos tu información personal a terceros. Este sitio tampoco solicita datos financieros ni bancarios, ya que no cobramos tarifas ni recibimos donaciones.</p>
 
-        <h2>3. Cookies</h2>
-        <p>Este sitio <strong>no utiliza cookies</strong> ni tecnologías similares. No hay banner de cookies porque no se almacena ningún dato en tu navegador.</p>
+        <h2>4. Cookies y almacenamiento local</h2>
+        <p>Este sitio <strong>no utiliza cookies</strong> ni tecnologías de rastreo en el navegador, tal como se detalla en nuestra <a href="politicas-cookies.html" style="font-weight:600;">Política de Cookies</a>.</p>
 
-        <h2>4. Enlaces a sitios externos</h2>
-        <p>Nuestro sitio puede contener enlaces a sitios web externos. No somos responsables de las prácticas de privacidad de esos sitios. Te recomendamos leer sus políticas de privacidad.</p>
+        <h2>5. Enlaces a sitios externos</h2>
+        <p>Nuestro sitio puede incluir referencias informativas. No somos responsables de las prácticas de privacidad de sitios web externos.</p>
 
-        <h2>5. Derechos del usuario</h2>
-        <p>Como no recopilamos datos personales de forma automática, no hay datos que puedas solicitar eliminar. Si nos escribiste por correo, puedes solicitar la eliminación de tu mensaje escribiendo a <a href="mailto:contacto@viasegura.colombia" style="color:var(--verde-700); font-weight:600;">contacto@viasegura.colombia</a>.</p>
+        <h2>6. Derechos del titular de los datos</h2>
+        <p>De conformidad con la normativa colombiana de protección de datos personales (Ley 1581 de 2012), si nos enviaste un correo electrónico puedes solicitar el acceso, actualización, rectificación o eliminación de tu mensaje escribiendo a <a href="mailto:marinoharold68@gmail.com" style="color:var(--verde-700); font-weight:600;">marinoharold68@gmail.com</a>.</p>
 
-        <h2>6. Cambios en esta política</h2>
-        <p>Podemos actualizar esta política de privacidad en el futuro. Cualquier cambio será publicado en esta misma página.</p>
+        <h2>7. Cambios en esta política</h2>
+        <p>Podemos actualizar esta política de privacidad para mantenerla clara y vigente. Cualquier actualización se publicará directamente en esta página.</p>
 
-        <h2>7. Contacto</h2>
+        <h2>8. Contacto</h2>
         <p>Si tienes preguntas sobre esta política de privacidad, escríbenos a:</p>
-        <p>📧 <a href="mailto:contacto@viasegura.colombia" style="color:var(--verde-700); font-weight:600;">contacto@viasegura.colombia</a></p>
+        <p>👤 Responsable: <strong>JORGE LUIS SANTAMARIA MORENO</strong><br>
+        📧 <a href="mailto:marinoharold68@gmail.com" style="color:var(--verde-700); font-weight:600;">marinoharold68@gmail.com</a></p>
       </div>
     </section>
   </main>
@@ -145,10 +159,10 @@ li{ margin-bottom:8px; color:var(--texto); }
         <div><h4>🛣️ VíaSegura Colombia</h4><p>Guía educativa y gratuita sobre seguridad vial, movilidad y transporte público en Colombia.</p></div>
         <div><h4>Temas principales</h4><ul><li><a href="index.html#seguridad">Seguridad vial</a></li><li><a href="index.html#movilidad">Movilidad vial</a></li><li><a href="index.html#transporte">Transporte público</a></li><li><a href="index.html#glosario">Glosario</a></li></ul></div>
         <div><h4>Información legal</h4><ul><li><a href="privacidad.html">Política de Privacidad</a></li><li><a href="politicas-cookies.html">Política de Cookies</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
-        <div><h4>Contacto</h4><ul><li>📧 <a href="mailto:contacto@viasegura.colombia">contacto@viasegura.colombia</a></li><li>📞 Emergencias: 123</li></ul></div>
+        <div><h4>Responsable y contacto</h4><ul><li>👤 JORGE LUIS SANTAMARIA MORENO</li><li>📧 <a href="mailto:marinoharold68@gmail.com">marinoharold68@gmail.com</a></li><li>🇨🇴 Colombia · Emergencias: 123</li></ul></div>
       </div>
       <div class="pie-legal">
-        <p>© 2026 VíaSegura Colombia — Todos los derechos reservados.</p>
+        <p>© 2026 VíaSegura Colombia — Responsable: JORGE LUIS SANTAMARIA MORENO. Todos los derechos reservados.</p>
         <p><a href="privacidad.html">Privacidad</a> · <a href="politicas-cookies.html">Cookies</a> · <a href="contacto.html">Contacto</a></p>
       </div>
     </div>
