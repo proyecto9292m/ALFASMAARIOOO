@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Política de Cookies | VíaSegura Colombia</title>
 <meta name="description" content="Política de cookies de VíaSegura Colombia. Este sitio no utiliza cookies ni scripts de seguimiento.">
+<meta name="author" content="JORGE LUIS SANTAMARIA MORENO — VíaSegura Colombia">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#145a32">
+<meta name="theme-color" content="#0b3320">
+<link rel="canonical" href="https://green-tree-097044810.3.azurestaticapps.net/politicas-cookies.html">
 <link rel="icon" href="img/favicon.ico" type="image/x-icon">
 <style>
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -20,24 +22,30 @@
   --radio:16px; --radio-sm:10px; --max:1140px; --trans:0.3s ease;
   --fuente:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
 }
+html, body{ scroll-behavior:smooth; }
 body{ font-family:var(--fuente); color:var(--texto); background:var(--blanco);
   line-height:1.75; font-size:16px; -webkit-font-smoothing:antialiased; }
 .contenedor{ width:100%; max-width:var(--max); margin:0 auto; padding:0 24px; }
+
+/* ===== CABECERA ===== */
 .cabecera{ position:sticky; top:0; background:rgba(255,255,255,0.97);
   backdrop-filter:blur(12px); border-bottom:1px solid var(--borde); z-index:1000; }
 .barra-nav{ display:flex; align-items:center; justify-content:space-between;
-  padding:13px 24px; max-width:var(--max); margin:0 auto; }
+  padding:13px 24px; max-width:var(--max); margin:0 auto; flex-wrap:wrap; gap:12px; }
 .logo{ display:flex; align-items:center; gap:10px; font-weight:800;
   font-size:1.15rem; color:var(--verde-900); text-decoration:none; }
 .logo-icono{ width:40px; height:40px; background:var(--verde-600);
   color:#fff; border-radius:11px; display:grid; place-items:center; font-size:1.1rem; }
-.menu{ display:flex; gap:2px; list-style:none; align-items:center; }
+.menu{ display:flex; gap:4px; list-style:none; align-items:center; flex-wrap:wrap; }
 .menu a{ color:var(--texto); padding:8px 14px; border-radius:var(--radio-sm);
   font-size:0.88rem; font-weight:600; transition:all var(--trans); text-decoration:none; }
 .menu a:hover{ background:var(--verde-50); color:var(--verde-700); }
 .menu a.activo{ color:var(--verde-700); }
-.franja-valores{ background:var(--verde-600); color:#fff; padding:9px 0;
+
+.franja-valores{ background:var(--verde-600); color:#fff; padding:9px 16px;
   text-align:center; font-weight:700; font-size:0.82rem; }
+
+/* ===== CONTENIDO ===== */
 .seccion{ padding:76px 0; }
 .seccion-encabezado{ max-width:740px; margin-bottom:40px; }
 .etiqueta-seccion{ display:inline-block; background:var(--verde-100); color:var(--verde-800);
@@ -49,28 +57,30 @@ h3{ font-size:1.1rem; font-weight:700; color:var(--verde-800); margin:20px 0 8px
 p{ margin:0 0 1rem; color:var(--texto); }
 ul{ margin:0 0 1rem 20px; padding:0; }
 li{ margin-bottom:8px; color:var(--texto); }
+a{ color:var(--verde-700); }
+
 .aviso{ border-radius:var(--radio); padding:22px 28px; border-left:5px solid var(--verde-500);
   background:var(--verde-50); margin:22px 0; }
 .aviso.info{ border-left-color:var(--verde-700); background:var(--verde-100); }
-.pie{ background:var(--verde-900); color:rgba(255,255,255,0.85); padding:56px 0 26px; }
+
+/* ===== PIE DE PÁGINA ===== */
+.pie{ background:var(--verde-900); color:rgba(255,255,255,0.88); padding:56px 0 26px; }
 .pie a{ color:var(--verde-200); transition:opacity var(--trans); text-decoration:none; }
 .pie a:hover{ color:#fff; }
-.pie-rejilla{ display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+.pie-rejilla{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
   gap:30px; margin-bottom:30px; }
 .pie h4{ color:#fff; margin-bottom:12px; }
-.pie p{ color:rgba(255,255,255,0.65); }
+.pie p{ color:rgba(255,255,255,0.72); font-size:0.92rem; }
 .pie ul{ list-style:none; padding:0; margin:0; }
-.pie ul li{ margin-bottom:5px; }
+.pie ul li{ margin-bottom:6px; font-size:0.9rem; }
 .pie-legal{ border-top:1px solid rgba(255,255,255,0.12); padding-top:22px;
-  font-size:0.83rem; text-align:center; color:rgba(255,255,255,0.45); }
-.pie-legal a{ color:rgba(255,255,255,0.7); margin:0 7px; }
+  font-size:0.83rem; text-align:center; color:rgba(255,255,255,0.65); }
+.pie-legal a{ color:rgba(255,255,255,0.85); margin:0 7px; }
 .pie-legal a:hover{ color:#fff; }
-@media (max-width:860px){
-  .menu{ position:absolute; top:66px; left:0; right:0; flex-direction:column;
-    align-items:stretch; background:#fff; border-bottom:1px solid var(--borde);
-    padding:10px 18px; box-shadow:0 12px 40px rgba(11,51,32,0.14); }
-  .menu a{ padding:11px 14px; }
+
+@media (max-width:700px){
   .seccion{ padding:52px 0; }
+  .menu a{ padding:6px 10px; font-size:0.82rem; }
 }
 </style>
 </head>
@@ -93,7 +103,7 @@ li{ margin-bottom:8px; color:var(--texto); }
     </nav>
   </header>
 
-  <div class="franja-valores">🛣️ Guía educativa gratuita · Seguridad vial · Sin pagos · Sin donaciones</div>
+  <div class="franja-valores">🛣️ Guía educativa gratuita · Seguridad vial en Colombia · Sin pagos · Sin donaciones</div>
 
   <main>
     <section class="seccion">
@@ -101,11 +111,11 @@ li{ margin-bottom:8px; color:var(--texto); }
         <div class="seccion-encabezado">
           <span class="etiqueta-seccion">Información legal</span>
           <h1>Política de Cookies</h1>
-          <p>Última actualización: 2026</p>
+          <p>Última actualización: noviembre de 2026</p>
         </div>
 
         <div class="aviso info">
-          <p><strong>VíaSegura Colombia</strong> es una guía educativa que <strong>no utiliza cookies</strong> ni tecnologías de seguimiento. Esta página explica qué son las cookies y por qué no las usamos.</p>
+          <p><strong>VíaSegura Colombia</strong> —proyecto educativo operado por <strong>JORGE LUIS SANTAMARIA MORENO</strong>— es una guía que <strong>no utiliza cookies</strong> ni tecnologías de seguimiento. Esta página explica qué son las cookies y por qué no las usamos.</p>
         </div>
 
         <h2>1. ¿Qué son las cookies?</h2>
@@ -121,7 +131,7 @@ li{ margin-bottom:8px; color:var(--texto); }
         </ul>
 
         <h2>3. ¿Por qué no usamos cookies?</h2>
-        <p>Porque este es un sitio educativo de libre acceso que no necesita rastrear a sus visitantes. Creemos en la privacidad y en un internet más simple y respetuoso.</p>
+        <p>Porque este es un sitio educativo de libre acceso que no necesita rastrear a sus visitantes. Creemos en la privacidad y en una navegación transparente y respetuosa.</p>
 
         <h2>4. ¿Qué pasa con el almacenamiento local?</h2>
         <p>Este sitio no utiliza almacenamiento local (localStorage) ni almacenamiento de sesión (sessionStorage) para guardar información sobre ti.</p>
@@ -130,7 +140,28 @@ li{ margin-bottom:8px; color:var(--texto); }
         <p>Si haces clic en un enlace que te lleva a otro sitio web, ese sitio puede utilizar sus propias cookies. Te recomendamos revisar sus políticas de cookies.</p>
 
         <h2>6. Cambios en esta política</h2>
-        <p>Si en el futuro decidiéramos implementar cookies (por ejemplo, para mejorar la experiencia), actualizaremos esta página y te informaremos de forma clara.</p>
+        <p>Si en el futuro decidiéramos implementar cookies técnicas, actualizaremos esta página y te informaremos de forma clara.</p>
 
-        <h2>7. Contacto</h2>
-        <p>Si tienes preguntas
+        <h2>7. Responsable y contacto</h2>
+        <p>El responsable de este sitio web (<code>https://green-tree-097044810.3.azurestaticapps.net/</code>) es <strong>JORGE LUIS SANTAMARIA MORENO</strong>, en Colombia. Si tienes preguntas sobre esta política de cookies, escríbenos a:</p>
+        <p>📧 <a href="mailto:marinoharold68@gmail.com" style="color:var(--verde-700); font-weight:600;">marinoharold68@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-rejilla">
+        <div><h4>🛣️ VíaSegura Colombia</h4><p>Guía educativa y gratuita sobre seguridad vial, movilidad y transporte público en Colombia.</p></div>
+        <div><h4>Temas principales</h4><ul><li><a href="index.html#seguridad">Seguridad vial</a></li><li><a href="index.html#movilidad">Movilidad vial</a></li><li><a href="index.html#transporte">Transporte público</a></li><li><a href="index.html#glosario">Glosario</a></li></ul></div>
+        <div><h4>Información legal</h4><ul><li><a href="privacidad.html">Política de Privacidad</a></li><li><a href="politicas-cookies.html">Política de Cookies</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+        <div><h4>Responsable y contacto</h4><ul><li>👤 JORGE LUIS SANTAMARIA MORENO</li><li>📧 <a href="mailto:marinoharold68@gmail.com">marinoharold68@gmail.com</a></li><li>🇨🇴 Colombia · Emergencias: 123</li></ul></div>
+      </div>
+      <div class="pie-legal">
+        <p>© 2026 VíaSegura Colombia — Responsable: JORGE LUIS SANTAMARIA MORENO. Todos los derechos reservados.</p>
+        <p><a href="privacidad.html">Privacidad</a> · <a href="politicas-cookies.html">Cookies</a> · <a href="contacto.html">Contacto</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
